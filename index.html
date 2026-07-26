@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilshan - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome icons (Social Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- EmailJS SDK Integration -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init("3n7ro87dSIhoFOjAh");
+       })();
+    </script>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <a href="#home" class="logo">Dilshan<span>.</span></a>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-cv" onclick="openPdfModal(event)">Preview CV</a>
+    </header>
+
+
+    <!-- PDF Modal Popup -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <!-- iframe to display the PDF -->
+            <iframe src="My.cv.pdf" width="100%" height="500px"></iframe>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="tag">
+                <span class="dot"></span> Hey, I am Dilshan
+            </div>
+            
+            <h1>Creative Web <span class="highlight">Designer</span> &<br>Front-End <span class="highlight">Developer</span></h1>
+            
+            <p>I design and build modern, user-friendly websites with <br> creative UI/UX solutions.</p>
+
+            <div class="buttons">
+                <a href="#contact" class="btn-primary">Hire Me</a>
+                <a href="#projects" class="btn-secondary">View Work</a>
+            </div>
+
+            <div class="socials">
+                <p>Connect With Me</p>
+                <div class="icons">
+                    <a href="https://www.facebook.com/profile.php?id=100094252467091"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.linkedin.com/in/dilshan-co-digital-b7a426424"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    
+                    <!-- X (Twitter) SVG Icon -->
+                    <a href="https://x.com/DilshanCoDigit" target="_blank" class="x-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="glow"></div>
+            <img src="profile.png.png" alt="Dilshan">
+
+            <!-- Floating Badges -->
+            <div class="tech-badge badge-1">
+                <i class="fab fa-html5" style="color: #e34f26;"></i> HTML5
+            </div>
+           
+            <div class="tech-badge badge-2">
+                <i class="fab fa-figma" style="color: #f24e1e;"></i> Figma
+            </div>
+
+            <div class="tech-badge badge-3">
+                <i class="fab fa-js-square" style="color: #f7df1e;"></i> JavaScript
+            </div>
+
+            <div class="tech-badge badge-4">
+                <i class="fab fa-react" style="color: #61dafb;"></i> React.js
+            </div>
+
+            <div class="tech-badge badge-5">
+                <i class="fab fa-css3-alt" style="color: #1572b6;"></i> CSS3
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <div class="tag"><span class="dot"></span> About Me</div>
+                <h2>Passionate Web Designer & <span class="highlight">Front-End Developer</span></h2>
+                
+                <p>
+                    I am Dilshan, a passionate Web Designer and Front-End Developer with 2+ years of hands-on experience building modern, user-focused digital experiences. 
+                </p>
+                <p>
+                    Guided by real-world industry practices through family-backed tech expertise—including exposure to software agency workflows and top-tier freelancing environments—I focus on writing clean code, designing sleek UI/UX, and turning complex ideas into functional web products.
+                </p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>02+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Dedication & Quality</p>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn-primary">Let's Work Together</a>
+            </div>
+
+            <div class="about-info-cards">
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-user"></i></div>
+                    <div>
+                        <span>Name</span>
+                        <h4>Dilshan</h4>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+                    <div>
+                        <span>Experience</span>
+                        <h4>2+ Years (Freelance)</h4>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <span>Email</span>
+                        <h4>sudathdilshan001@gmail.com</h4>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <span>Location</span>
+                        <h4>Colombo, Sri Lanka</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section class="skills" id="skills">
+        <div class="section-title">
+            <div class="tag"><span class="dot"></span> Skills & Tools</div>
+            <h2>My Technical <span class="highlight">Expertise</span></h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5" style="color: #e34f26;"></i>
+                <h3>HTML5</h3>
+                <p>Structuring modern web pages</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt" style="color: #1572b6;"></i>
+                <h3>CSS3</h3>
+                <p>Styling beautiful web interfaces</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js-square" style="color: #f7df1e;"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive & dynamic logic</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-figma" style="color: #f24e1e;"></i>
+                <h3>Figma</h3>
+                <p>Designing clean UI/UX prototypes</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3" style="color: #38bdf8;"></i>
+                <h3>Tailwind CSS</h3>
+                <p>Utility-first rapid styling</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-github" style="color: #ffffff;"></i>
+                <h3>Git / GitHub</h3>
+                <p>Version control & collaboration</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-image" style="color: #31a8ff;"></i>
+                <h3>Photoshop</h3>
+                <p>Visual asset editing & graphics</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-mobile-alt" style="color: #f2551c;"></i>
+                <h3>Responsive Design</h3>
+                <p>Building sites for all screen sizes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-title">
+            <div class="tag"><span class="dot"></span> Projects</div>
+            <h2>Featured <span class="highlight">Works</span></h2>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/600x400/161616/ffffff?text=E-Commerce+UI" alt="E-Commerce Project">
+                </div>
+                <div class="project-info">
+                    <h3>Modern E-Commerce Platform</h3>
+                    <p>A fully responsive modern online shopping interface with dynamic cart functionality and clean UX.</p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="btn-project">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/600x400/161616/ffffff?text=Dashboard+UI" alt="Dashboard Project">
+                </div>
+                <div class="project-info">
+                    <h3>Analytics Dashboard UI</h3>
+                    <p>Sleek dark-themed admin dashboard for business analytics with customized chart layouts.</p>
+                    <div class="project-tech">
+                        <span>Tailwind CSS</span>
+                        <span>Figma</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="btn-project">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/600x400/161616/ffffff?text=Creative+Agency" alt="Agency Project">
+                </div>
+                <div class="project-info">
+                    <h3>Creative Agency Landing Page</h3>
+                    <p>A high-converting landing page designed for digital agencies featuring smooth animations.</p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Photoshop</span>
+                    </div>
+                    <a href="#" class="btn-project">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <!-- Left Side: Info & Socials -->
+            <div class="contact-info">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Location</span>
+                            <h4>Colombo, Sri Lanka</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links-container">
+                    <p>Connect with me on Social Media:</p>
+                    <div class="social-buttons">
+                        <a href="javascript:void(0);" class="s-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="javascript:void(0);" class="s-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="javascript:void(0);" class="s-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="javascript:void(0);" class="s-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M12.6 0h2.454l-5.36 6.126L16 16h-4.937l-3.867-5.07-4.425 5.07H0.316l5.733-6.554L0 0h5.063l3.495 4.633L12.6 0zm-.86 14.538h1.36L4.323 1.397H2.863l8.877 13.141z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0);" class="s-btn"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="javascript:void(0);" class="s-btn"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Contact Form -->
+            <div class="contact-form-box">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit-btn" id="submit-btn">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Dilshan. All rights reserved.</p>
+    </footer>
+
+    <!-- Linking JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
